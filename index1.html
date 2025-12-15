@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>林间笔记 - 个人技术博客</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入字体图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入谷歌字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">林间笔记</a>
+            <div class="nav-links">
+                <a href="#" class="active">首页</a>
+                <a href="#articles">文章</a>
+                <a href="#about">关于我</a>
+                <a href="#contact">联系</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 移动端菜单 -->
+    <div class="mobile-menu">
+        <a href="#" class="active">首页</a>
+        <a href="#articles">文章</a>
+        <a href="#about">关于我</a>
+        <a href="#contact">联系</a>
+    </div>
+
+    <!-- 英雄区 -->
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>探索技术与生活的边界</h1>
+            <p>分享编程经验、技术思考和生活感悟</p>
+            <a href="#articles" class="btn">阅读文章</a>
+        </div>
+    </section>
+
+    <!-- 主要内容区 -->
+    <main class="main-content container">
+        <!-- 文章列表 -->
+        <section class="articles" id="articles">
+            <h2 class="section-title">最新文章</h2>
+            <div class="article-grid">
+                <!-- 文章卡片1 -->
+                <article class="article-card">
+                    <img src="https://picsum.photos/seed/blog1/600/400" alt="JavaScript性能优化技巧" class="article-img">
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> 2025-01-15</span>
+                            <span><i class="fas fa-tag"></i> JavaScript</span>
+                        </div>
+                        <h3 class="article-title">
+                            <a href="#">JavaScript性能优化的7个实用技巧</a>
+                        </h3>
+                        <p class="article-excerpt">
+                            本文总结了日常开发中可以立即应用的JavaScript性能优化技巧，从内存管理到代码执行效率，帮助你写出更高效的代码...
+                        </p>
+                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- 文章卡片2 -->
+                <article class="article-card">
+                    <img src="https://picsum.photos/seed/blog2/600/400" alt="CSS布局实战" class="article-img">
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> 2025-01-10</span>
+                            <span><i class="fas fa-tag"></i> CSS</span>
+                        </div>
+                        <h3 class="article-title">
+                            <a href="#">现代CSS布局实战：Flex与Grid详解</a>
+                        </h3>
+                        <p class="article-excerpt">
+                            告别传统的浮动布局，本文详细讲解Flexbox和Grid的使用场景和实战技巧，让你的页面布局更加灵活和高效...
+                        </p>
+                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- 文章卡片3 -->
+                <article class="article-card">
+                    <img src="https://picsum.photos/seed/blog3/600/400" alt="前端工程化实践" class="article-img">
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span><i class="fas fa-calendar"></i> 2025-01-05</span>
+                            <span><i class="fas fa-tag"></i> 工程化</span>
+                        </div>
+                        <h3 class="article-title">
+                            <a href="#">前端工程化实践：从0到1搭建完整项目</a>
+                        </h3>
+                        <p class="article-excerpt">
+                            本文分享如何搭建一个规范的前端工程化项目，包括脚手架选择、模块化开发、自动化构建和部署等关键环节...
+                        </p>
+                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="load-more">
+                <a href="#" class="btn">加载更多</a>
+            </div>
+        </section>
+
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <!-- 博主信息 -->
+            <div class="author-card" id="about">
+                <img src="https://picsum.photos/seed/author/200/200" alt="博主头像" class="author-avatar">
+                <h3 class="author-name">林小码</h3>
+                <p class="author-bio">前端开发工程师，热爱技术分享和开源社区，专注于现代前端技术栈的研究与实践。</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-zhihu"></i></a>
+                </div>
+            </div>
+
+            <!-- 热门标签 -->
+            <div class="tags-widget">
+                <h3 class="widget-title">热门标签</h3>
+                <div class="tags">
+                    <a href="#" class="tag">JavaScript</a>
+                    <a href="#" class="tag">CSS</a>
+                    <a href="#" class="tag">HTML</a>
+                    <a href="#" class="tag">React</a>
+                    <a href="#" class="tag">Vue</a>
+                    <a href="#" class="tag">工程化</a>
+                    <a href="#" class="tag">性能优化</a>
+                    <a href="#" class="tag">面试</a>
+                </div>
+            </div>
+
+            <!-- 热门文章 -->
+            <div class="popular-articles">
+                <h3 class="widget-title">热门文章</h3>
+                <ul>
+                    <li>
+                        <a href="#">
+                            <span class="rank">1</span>
+                            <span class="title">2025年前端面试高频题汇总</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="rank">2</span>
+                            <span class="title">React Hooks完全指南</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <span class="rank">3</span>
+                            <span class="title">TypeScript从入门到精通</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 联系方式 -->
+            <div class="contact-widget" id="contact">
+                <h3 class="widget-title">联系我</h3>
+                <ul class="contact-info">
+                    <li><i class="fas fa-envelope"></i> contact@linjiannote.com</li>
+                    <li><i class="fas fa-phone"></i> +86 138 **** 8888</li>
+                    <li><i class="fas fa-map-marker-alt"></i> 北京市朝阳区</li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <!-- 订阅区 -->
+    <section class="subscribe">
+        <div class="container">
+            <h2>订阅我的博客</h2>
+            <p>第一时间获取最新的技术文章和教程</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="输入你的邮箱地址" required>
+                <button type="submit" class="btn">订阅</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">林间笔记</a>
+                    <p>探索技术与生活的边界</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#articles">文章</a></li>
+                        <li><a href="#about">关于我</a></li>
+                        <li><a href="#contact">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>关注我</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-zhihu"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 林间笔记 - 个人技术博客. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 移动端菜单切换
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // 关闭移动端菜单
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
